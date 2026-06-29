@@ -1,0 +1,15 @@
+# Neural Emotion & Attention Engine — dependencies
+#
+# Fully offline, CPU-only, and TensorFlow-free. Tested on Python 3.10 / 3.11.
+#
+# Models are downloaded automatically on first run into ./models/ :
+#   * face_landmarker.task        (MediaPipe face mesh + iris)
+#   * emotion-ferplus-8.onnx      (emotion)
+#   * gender_googlenet.onnx       (gender)
+#   * age_googlenet.onnx          (age)
+# After the first run everything is local/offline.
+
+opencv-python>=4.8,<5
+numpy>=1.24,<2
+mediapipe>=0.10.9        # uses the modern mediapipe.tasks Face Landmarker API
+onnxruntime>=1.16        # emotion/age/gender inference (no TensorFlow needed)

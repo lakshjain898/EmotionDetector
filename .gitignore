@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Auto-downloaded model weights (face_landmarker.task, *.onnx)
+models/
+
+# Engine output
+captures/
+recordings/
+
+# DeepFace caches its downloaded models here
+.deepface/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
